@@ -1,0 +1,86 @@
+{
+  "name": "Global Vaccination & Health Analytics",
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#2563EB",
+
+  "dataColors": [
+    "#16A34A",
+    "#2563EB",
+    "#F59E0B",
+    "#DC2626",
+    "#0EA5E9",
+    "#7C3AED",
+    "#14B8A6",
+    "#FB7185"
+  ],
+
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{
+          "color": {
+            "solid": { "color": "#FFFFFF" }
+          },
+          "transparency": 0
+        }],
+        "title": [{
+          "fontFamily": "Segoe UI Semibold",
+          "fontSize": 12,
+          "color": {
+            "solid": { "color": "#0F172A" }
+          }
+        }],
+        "labels": [{
+          "fontFamily": "Segoe UI",
+          "fontSize": 10,
+          "color": {
+            "solid": { "color": "#1F2937" }
+          }
+        }],
+        "legend": [{
+          "fontFamily": "Segoe UI",
+          "fontSize": 10,
+          "labelColor": {
+            "solid": { "color": "#1F2937" }
+          }
+        }]
+      }
+    },
+
+    "card": {
+      "*": {
+        "labels": [{
+          "fontSize": 20,
+          "color": {
+            "solid": { "color": "#0F172A" }
+          }
+        }],
+        "categoryLabels": [{
+          "fontSize": 11,
+          "color": {
+            "solid": { "color": "#475569" }
+          }
+        }]
+      }
+    },
+
+    "table": {
+      "*": {
+        "grid": [{
+          "gridVertical": false,
+          "gridHorizontal": true,
+          "rowPadding": 6
+        }]
+      }
+    },
+
+    "map": {
+      "*": {
+        "legend": [{
+          "fontSize": 10
+        }]
+      }
+    }
+  }
+}
